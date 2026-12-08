@@ -140,7 +140,7 @@ export default function App() {
         <img src="/graphic.png" alt="Decoration" className="absolute top-0 right-0 w-[600px] md:w-[800px] opacity-40 mix-blend-screen pointer-events-none transform translate-x-20 -translate-y-10" />
 
         {/* Mascot Pointing (Left) */}
-        <img src="/mascot2.png" alt="Mascot Pointing" className="hidden lg:block absolute bottom-0 left-0 xl:left-12 w-64 xl:w-[22rem] z-10" style={{ transform: 'scaleX(-1)' }} />
+        <img src="/mascot2.png" alt="Mascot Pointing" className="hidden lg:block absolute bottom-0 left-0 xl:left-12 w-64 xl:w-[22rem] z-10" />
 
         {/* Mascot Jumping with Gift (Right) */}
         <img src="/mascot3.png" alt="Mascot Jumping" className="hidden lg:block absolute bottom-0 right-0 xl:right-12 w-64 xl:w-[22rem] z-10" />
@@ -175,8 +175,8 @@ export default function App() {
         {/* Progress Tracker Card */}
         <div className="relative bg-white rounded-2xl shadow-xl p-6 md:p-8 border border-gray-100">
           
-          {/* Mascot holding phone peeking out top right */}
-          <img src="/mascot1.png" alt="Mascot with phone" className="absolute -top-24 right-4 w-32 md:w-48 drop-shadow-2xl z-30 hidden md:block pointer-events-none" />
+          {/* Mascot holding phone peeking out top left instead of right */}
+          <img src="/mascot1.png" alt="Mascot with phone" className="absolute -top-24 left-8 w-32 md:w-48 drop-shadow-2xl z-30 hidden md:block pointer-events-none" style={{ transform: 'scaleX(-1)' }} />
 
           <div className="flex justify-between items-end mb-4 relative z-10">
             <div>
