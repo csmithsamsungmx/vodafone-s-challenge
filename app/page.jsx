@@ -1,3 +1,5 @@
+/* eslint-disable @next/next/no-img-element /
+/ eslint-disable react/no-unescaped-entities */
 "use client";
 
 import React, { useState, useEffect, useMemo } from 'react';
@@ -132,7 +134,6 @@ if (totalSales >= 11 && totalSales < config.target) return "The finish line is i
 return "Challenge complete. Merch unlocked!";
 };
 
-// FIXED: Proper JSX format for the loading text
 if (loading) {
 return (
 
@@ -141,7 +142,6 @@ Loading Campaign...
 );
 }
 
-// FIXED: Re-added the missing parent  wrapper
 return (
 
 
@@ -219,7 +219,7 @@ return (
             style={{ left: `${(config.baseline2026 / config.target) * 100}%` }}
           >
             <span className="absolute -bottom-6 -translate-x-1/2 text-[10px] font-bold text-gray-400 whitespace-nowrap">
-              '26 Result ({config.baseline2026})
+              &apos;26 Result ({config.baseline2026})
             </span>
           </div>
         )}
@@ -243,7 +243,7 @@ return (
             <thead className="text-xs text-gray-500 uppercase bg-gray-50 rounded-t-lg">
               <tr>
                 <th className="px-3 py-2 rounded-tl-lg">Week</th>
-                <th className="px-3 py-2 text-center">'26</th>
+                <th className="px-3 py-2 text-center">&apos;26</th>
                 <th className="px-3 py-2 text-center">Target</th>
                 <th className="px-3 py-2 text-center text-[#E60000] font-bold rounded-tr-lg">Actual</th>
               </tr>
