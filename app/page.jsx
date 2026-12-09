@@ -18,18 +18,18 @@ const INITIAL_SALES_DATA = {
 };
 
 const INITIAL_CONFIG = {
-  target: 14,
+  target: 18,
   rewardValue: 100,
   baseline2025: 18,
   baseline2026: 7,
 };
 
 const WEEKLY_TARGETS = [
-  { week: 1, target: 2, cumTarget: 2, baseline26: 0 },
-  { week: 2, target: 3, cumTarget: 5, baseline26: 3 },
-  { week: 3, target: 3, cumTarget: 8, baseline26: 2 },
-  { week: 4, target: 3, cumTarget: 11, baseline26: 1 },
-  { week: 5, target: 3, cumTarget: 14, baseline26: 1 },
+  { week: 1, target: 3, cumTarget: 3, baseline26: 0 },
+  { week: 2, target: 3, cumTarget: 6, baseline26: 3 },
+  { week: 3, target: 4, cumTarget: 10, baseline26: 2 },
+  { week: 4, target: 4, cumTarget: 14, baseline26: 1 },
+  { week: 5, target: 4, cumTarget: 18, baseline26: 1 },
 ];
 
 const DEVICE_LABELS = {
@@ -150,7 +150,7 @@ export default function App() {
             Vodafone Belmont × Samsung
           </p>
           <h1 className="text-4xl md:text-6xl font-black text-white italic tracking-tight mb-4 drop-shadow-md">
-            14 DEVICES.<br />ONE TEAM.
+            18 DEVICES.<br />ONE TEAM.
           </h1>
           <p className="text-xl text-white/90 font-medium mb-10">
             The January Galaxy S Challenge
